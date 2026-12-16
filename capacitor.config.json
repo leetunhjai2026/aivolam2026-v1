@@ -1,0 +1,10 @@
+{
+  "appId": "com.leetunhj.aivolam2026",
+  "appName": "aivolam2026.v1",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "android": {
+    "allowMixedContent": true,
+    "backgroundColor": "#132426"
+  }
+}
